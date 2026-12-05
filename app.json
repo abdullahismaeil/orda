@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Orda",
+    "slug": "orda-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "orda",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0B0E",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0B0E"
+    },
+    "ios": {
+      "bundleIdentifier": "ly.orda.app",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "امسح رمز QR الطاولة أو غرفة الفندق للطلب المباشر عبر أوردا · Scan table or hotel room QR codes to order directly with Orda."
+      }
+    },
+    "android": {
+      "package": "ly.orda.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0B0E",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "VIBRATE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "امسح رمز QR الطاولة أو الغرفة لفتح منيو أوردا مباشرة"
+        }
+      ]
+    ],
+    "extra": {
+      "apiBaseUrl": "https://orda.ly",
+      "eas": {
+        "projectId": "1d58e2e2-44c3-44db-aa14-bbcd9c82364f"
+      }
+    },
+    "owner": "abdoooooo1"
+  }
+}
